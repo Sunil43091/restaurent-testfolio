@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+body {
+  font-family: 'Josefin Sans', sans-serif;
+}
+@import "tailwindcss";
+#hero-slider .swiper-button-prev,
+#hero-slider .swiper-button-next {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #000002;
+  color: #fff;
+  border: 1px solid #BD9675;
+}
+
+#hero-slider .swiper-button-prev {
+  left: 100px;
+}
+
+#hero-slider .swiper-button-next {
+  right: 100px;
+}
+#hero-slider svg.swiper-navigation-icon,
+#coffee-slider svg.swiper-navigation-icon {
+  width: 10px;
+}
+
+#coffee-slider .swiper-button-prev,
+#coffee-slider .swiper-button-next {
+  position: absolute;
+  top: 95%;
+  z-index: 9999 !important;
+}
+
+#coffee-slider .swiper-button-prev {
+  left: 40%;
+}
+
+#coffee-slider .swiper-button-next {
+  right: 40%;
+}
+#coffee-slider .swiper-wrapper {
+  padding-bottom: 80px;
+}
+#coffee-slider  span.swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+}
+
+@media(max-width: 767px) {
+#hero-slider .swiper-button-prev,
+#hero-slider .swiper-button-next {
+  display: none;
+}
+#hero-slider .swiper-button-next {
+      display: none;
+}
+#coffee-slider .swiper-button-next,
+#coffee-slider .swiper-button-prev
+{
+     display: none;
+}
+}
